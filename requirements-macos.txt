@@ -1,0 +1,23 @@
+# macOS 专用依赖
+PyObjC>=9.2
+pyobjc-framework-IOBluetooth>=9.2
+pyobjc-framework-Cocoa>=9.2
+pyobjc-framework-CoreBluetooth>=9.2
+
+# 基础依赖（与 Linux 版共享）
+asyncio
+aiohttp>=3.8.0
+websockets>=10.0
+numpy>=1.21.0
+
+# 开发工具
+pytest>=7.0.0
+pytest-asyncio>=0.20.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.990
+
+# UI 相关（可选）
+PyQt6>=6.4.0
+PyQt6-WebEngine>=6.4.0
+qasync>=0.24.0

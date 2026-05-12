@@ -1,0 +1,25 @@
+# macOS Switch 控制器项目依赖
+
+# Core dependencies
+pyobjc>=9.0
+pyobjc-framework-CoreBluetooth>=9.0
+pyobjc-framework-IOBluetooth>=9.0
+pyobjc-framework-Foundation>=9.0
+pyobjc-framework-Cocoa>=9.0
+
+# Optional UI dependencies
+# PyQt6>=6.4.0
+# qasync>=0.24.0
+
+# Development dependencies
+pytest>=7.0
+pytest-asyncio>=0.20
+black>=22.0
+flake8>=5.0
+mypy>=0.990
+pytest-cov>=4.0
+
+# Runtime utilities
+aiofiles>=23.0
+click>=8.0
+rich>=13.0
